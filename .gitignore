@@ -1,0 +1,10 @@
+build/
+dist/
+*.spec
+__pycache__/
+*.py[cod]
+*.dll
+*.bak
+*.ico
+*.jpg
+*.png
